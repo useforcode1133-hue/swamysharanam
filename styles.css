@@ -1,0 +1,144 @@
+/* From Uiverse.io by Shoh2008 - https://uiverse.io/Shoh2008/cowardly-catfish-27
+   MIT License, Copyright (c) Shoh2008 (c0der) */
+:root{color-scheme:light;--paper:#f3ead8;--paper-deep:#e9dcc0;--maroon:#294637;--maroon-dark:#1b3026;--gold:#a77b39;--gold-light:#c8a769;--ink:#3d392d;--muted:#6d624d}
+*{box-sizing:border-box}
+html{min-width:320px;scroll-behavior:smooth;background:#e9dfcd}
+body{display:grid;place-items:center;margin:0;min-height:100svh;padding:82px 18px 18px;color:var(--ink);font-family:"Noto Serif Telugu","Nirmala UI","Gautami",serif;background:radial-gradient(ellipse at 50% 0,#fffaf0 0,#eee3cf 56%,#e6d8c0 100%);}
+.invitation-shell{position:relative;width:min(100%,720px);min-height:850px;margin:0 auto;perspective:1500px;filter:drop-shadow(0 22px 26px #50351b23)}
+.invitation{position:relative;z-index:1;min-height:850px;margin:0;padding:60px clamp(25px,8vw,76px) 42px;overflow:hidden;border:1px solid #bd9c5e;outline:1px solid #d3bd8c;outline-offset:-8px;background:radial-gradient(ellipse at 50% 0,#fffdf6 0,transparent 48%),repeating-linear-gradient(0deg,#fff0 0 5px,#97774706 6px 7px),linear-gradient(130deg,#f8f1e3,#efe3cc 55%,#f7f0e1);text-align:center;}
+.invitation:before{position:absolute;inset:17px;content:"";pointer-events:none;border:1px solid #c8ad78a3;}
+.corner{position:absolute;z-index:2;color:#a77b39;font-size:24px;line-height:1}.corner--tl{top:12px;left:12px}.corner--tr{top:12px;right:12px}.corner--bl{bottom:12px;left:12px}.corner--br{right:12px;bottom:12px}
+.host{position:relative;padding-bottom:23px}.host:after{position:absolute;bottom:7px;left:50%;width:140px;height:1px;content:"";transform:translateX(-50%);background:linear-gradient(90deg,transparent,#ae874c,transparent)}
+.host-name{margin:0;color:var(--maroon);font-size:clamp(23px,4.5vw,29px);font-weight:700}.host-role,.host-study,.host-phone{margin:7px 0 0;color:var(--muted);font-size:clamp(15px,2.9vw,18px);line-height:1.8}.host-study{margin-top:2px}.host-phone{margin-top:6px;font-family:Georgia,serif;font-size:15px;letter-spacing:.035em}
+.auspicious{display:flex;align-items:center;justify-content:center;gap:clamp(7px,2vw,18px);margin:3px 0 18px;color:var(--gold);font-size:clamp(13px,3vw,17px);font-weight:600}.auspicious i{color:#bc9656;font-size:10px;font-style:normal}
+.hero{position:relative;padding-top:0}.hero h1{margin:0;color:var(--maroon);font-size:clamp(21px,4.6vw,33px);font-weight:700;line-height:1.75}.title-flourish{display:flex;align-items:center;justify-content:center;gap:11px;margin:12px auto 20px;color:#a98243;font-size:17px}.title-flourish span{width:76px;height:1px;background:linear-gradient(90deg,transparent,#b28e53)}.title-flourish span:last-child{transform:rotate(180deg)}
+.date-card{display:flex;align-items:center;justify-content:center;gap:clamp(12px,4vw,31px);padding:17px 9px 15px;border:1px solid #bc9c62;background:#f8f1e4;box-shadow:inset 0 0 0 4px #eadfc9,0 3px 10px #65441a0b}.date-piece{display:flex;min-width:0;flex-direction:column;align-items:center}.date-label{margin-bottom:5px;color:#836b4c;font-size:14px}.date-piece strong{color:var(--maroon);font-size:clamp(18px,3.8vw,25px);font-weight:700;white-space:nowrap}.date-piece small{color:#846a45;font-size:14px}.date-divider{width:1px;height:46px;flex:0 0 1px;background:linear-gradient(transparent,#b6965d,transparent)}
+.message{margin-top:27px;text-align:justify;text-align-last:center}.message p{margin:0 0 18px;color:#49392e;font-size:clamp(17px,2.8vw,19px);line-height:2.12}
+.framed-photo{position:relative;display:table;max-width:100%;margin:24px auto;padding:7px;border:1px solid #ae894b;background:linear-gradient(135deg,#fff8e9,#e9d9b7);box-shadow:0 5px 17px #56391b17}.framed-photo:before{position:absolute;inset:3px;content:"";border:1px solid #c8ad78;pointer-events:none}.framed-photo img{display:block;width:auto;height:auto;max-width:100%;max-height:470px;object-fit:contain}.main-photo{margin-top:20px;margin-bottom:24px}.family-photo{margin:16px auto 19px}.family-photo img{max-height:360px}.closing{margin:0 auto 6px}
+.venue{margin-top:22px}.venue-heading{display:flex;align-items:center;justify-content:center;gap:14px}.venue-heading span{width:42px;height:1px;background:linear-gradient(90deg,transparent,#b18b4d)}.venue-heading span:last-child{transform:rotate(180deg)}.venue h2{margin:0;color:var(--maroon);font-size:17px;font-weight:700}
+.map-button,.share-button{display:inline-flex;min-height:43px;align-items:center;justify-content:center;gap:8px;margin:15px 4px 0;padding:8px 17px;border:1px solid #9c753e;color:#fff9eb;background:var(--maroon);font-family:Georgia,"Noto Serif Telugu",serif;font-size:13px;text-decoration:none;transition:background .2s,transform .2s}.map-button:hover,.share-button:hover,.map-button:focus-visible,.share-button:focus-visible{transform:translateY(-2px);background:#7b3035}.map-button svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7}.map-button span{font-size:16px}.share-button{color:var(--maroon);background:transparent}.share-button:hover,.share-button:focus-visible{color:#fff9eb}.footer{margin-top:18px;color:#a98243;font-size:14px}
+.host-photo{margin:14px auto}.host-photo img{max-height:310px}
+.floating-directions{position:fixed;z-index:8;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));display:grid;width:58px;height:58px;place-items:center;border:1px solid #d0ad6d;border-radius:50%;color:#f8efd9;background:var(--maroon);box-shadow:0 5px 18px #32131c55,inset 0 0 0 3px #ffffff12;transition:transform .2s,box-shadow .2s,background .2s}.floating-directions:hover,.floating-directions:focus-visible{transform:translateY(-3px) scale(1.04);background:#782d35;box-shadow:0 8px 24px #32131c66}.floating-directions svg{width:25px;height:25px;fill:none;stroke:#e2c17d;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.cover{position:absolute;z-index:3;inset:0;display:flex;width:100%;min-height:850px;flex-direction:column;align-items:center;justify-content:flex-start;padding:52px 30px 38px;overflow:hidden;border:1px solid #a9803f;outline:1px solid #d4bc84;outline-offset:-9px;color:var(--maroon);background:radial-gradient(ellipse at 50% 36%,#fff7e8 0,#f4ead5 47%,#e8d7b6 100%);font-family:inherit;text-align:center;cursor:pointer;transform-origin:left center;transition:transform 1s cubic-bezier(.2,.72,.2,1),opacity .7s ease,visibility .7s;backface-visibility:hidden}
+.cover-border{position:absolute;inset:18px;pointer-events:none;border:1px solid #bd9b61}.cover-border:before,.cover-border:after{position:absolute;left:50%;width:170px;height:1px;content:"";transform:translateX(-50%);background:linear-gradient(90deg,transparent,#b38c4b,transparent)}.cover-border:before{top:38px}.cover-border:after{bottom:36px}.cover-topline{position:relative;margin:10px 0 26px;color:#9a733c;font-size:clamp(14px,3vw,18px);font-weight:600}.cover-art{position:relative;width:min(66%,330px);height:380px;overflow:hidden;border:1px solid #b5945c;padding:6px;background:#f7efdf;box-shadow:0 8px 24px #56391b25}.cover-art img{display:block;width:100%;height:100%;object-fit:contain;background:#f7efdf}.cover-title{margin-top:24px;font-size:clamp(20px,4vw,27px);font-weight:700}.cover-subtitle{margin-top:5px;color:#80613c;font-size:clamp(16px,3vw,20px)}.open-prompt{display:flex;align-items:center;gap:9px;margin-top:26px;color:#8d6b3c;font:13px Georgia,serif;letter-spacing:.04em}.open-prompt b{font-size:16px;font-weight:400;animation:nudge 2s ease-in-out infinite}@keyframes nudge{50%{transform:translateX(3px)}}
+.invitation-shell.is-open .cover{visibility:hidden;opacity:0;transform:rotateY(-95deg) translateX(-25%);pointer-events:none}.invitation-shell.is-open .invitation{animation:cardReveal .9s ease both}@keyframes cardReveal{from{opacity:.5;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.cover{min-height:0;padding:32px 30px 30px}.cover-art{height:clamp(240px,42vh,355px)}
+@media(max-width:520px){body{padding:10px 8px 26px}.invitation{padding:49px 24px 37px}.cover{padding:27px 24px 27px}.cover-topline{margin:6px 0 16px}.cover-art{width:min(78%,320px);height:clamp(220px,41vh,315px)}.cover-title{margin-top:17px}.open-prompt{margin-top:18px}.date-card{gap:10px;padding:15px 5px 13px}.date-piece strong{font-size:clamp(17px,4.5vw,21px)}.date-label,.date-piece small{font-size:13px}.date-divider{height:38px}.message{margin-top:22px}.message p{font-size:17px;line-height:2.08;margin-bottom:17px}.host-name{font-size:24px}.host-role,.host-study{font-size:16px}.desktop-break{display:none}.floating-directions{right:14px;bottom:max(14px,env(safe-area-inset-bottom));width:54px;height:54px}}
+@media(max-height:760px) and (min-width:521px){body{padding-top:16px}.invitation-shell,.invitation,.cover{min-height:780px}.cover-art{height:320px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Keep the closed cover content-sized; reveal the full invitation only after it is opened. */
+.invitation-shell{min-height:0}
+.cover{position:relative;inset:auto;min-height:0}
+.invitation{display:none;min-height:0}
+.invitation-shell.is-open .cover{position:absolute;inset:0 0 auto;min-height:0}
+.invitation-shell.is-open .invitation{display:block}
+.language-control{position:fixed;z-index:20;top:max(12px,env(safe-area-inset-top));right:max(18px,env(safe-area-inset-right));display:flex;align-items:center;justify-content:center;gap:9px;padding:7px 11px;border:1px solid #b8995d;border-radius:999px;color:#dfca9c;background:#294637;box-shadow:0 5px 18px #18362955,inset 0 0 0 2px #ffffff10;font-size:12px;line-height:1;transition:transform .2s,box-shadow .2s}
+.language-control:hover,.language-control:focus-within{transform:translateY(-2px);box-shadow:0 8px 24px #18362966,inset 0 0 0 2px #ffffff10}
+.language-name{white-space:nowrap;transition:color .2s,font-weight .2s}
+.language-control.is-telugu .language-name-te,.language-control.is-english .language-name-en{color:#fff7e6;font-weight:700}
+.ayyappa-toggle{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;width:75px;height:25px}
+.ayyappa-toggle input[type="checkbox"]{position:relative;display:block;width:75px;height:25px;margin:0;padding-right:25px;border:0;border-radius:25px;background-image:linear-gradient(hsla(0,0%,0%,.1),hsla(0,0%,100%,.1)),linear-gradient(90deg,#294637 50%,#c8a769 50%);background-size:100% 100%,200% 100%;background-position:0 0,15px 0;box-shadow:inset 0 1px 4px #0008,inset 0 0 10px #0005,0 0 0 1px #0002,0 -1px 2px 2px #0003,0 2px 2px 2px #fff9;-webkit-appearance:none;appearance:none;cursor:pointer;transition:background-position .25s,padding .25s;}
+.ayyappa-toggle input[type="checkbox"]:after{display:block;width:50px;height:25px;border-radius:25px;background-color:#eee;background-image:linear-gradient(#ffffff1a,#0000001a);box-shadow:inset 0 1px 1px #fff,inset 0 -1px 1px #0004,0 1px 3px 1px #0008,0 0 2px #0004;content:"";}
+.ayyappa-toggle input[type="checkbox"]:checked{padding-right:0;padding-left:25px;background-position:0 0,35px 0}
+.ayyappa-toggle input[type="checkbox"]:focus-visible{outline:2px solid #a77b39;outline-offset:3px}
+html:lang(en) body{font-family:"Playfair Display",Georgia,"Times New Roman",serif}
+html:lang(en) .host-phone{font-family:Georgia,serif}
+body.invitation-open{display:block;min-height:100vh;padding:82px 18px 18px}
+body.invitation-open .invitation-shell{margin:0 auto}
+.cover-topline{max-width:100%;font-size:clamp(12px,2.6vw,16px)}
+.cover-title,.cover-subtitle{max-width:100%;line-height:1.55}
+.open-prompt{min-height:46px;justify-content:center;margin:20px auto 0;padding:9px 20px;border:1px solid #b8995d;border-radius:3px;color:#fff7e6;background:#294637;box-shadow:0 3px 10px #18362922;font-family:"Noto Serif Telugu","Nirmala UI",Georgia,serif;font-size:clamp(16px,2.4vw,18px);font-weight:600;letter-spacing:0;transition:background .2s,box-shadow .2s,transform .2s}
+.open-prompt b{color:#e2c17d;font:600 18px Georgia,serif}
+@media(hover:hover){.cover:hover .open-prompt{background:#385844;box-shadow:0 5px 15px #18362933;transform:translateY(-1px)}}
+.cover:active .open-prompt{transform:scale(.98)}
+.cover:focus-visible .open-prompt{outline:2px solid #c8a769;outline-offset:3px}
+html:lang(en) .auspicious{gap:9px;font-family:Georgia,serif;font-size:clamp(11px,2.1vw,13px)}
+html:lang(en) .cover-topline{font-family:Georgia,serif;font-size:clamp(11px,2.2vw,14px)}
+@media(max-width:520px){body{padding:72px 12px 12px}.language-control{top:max(10px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));gap:6px;padding:5px 8px;font-size:11px}.ayyappa-toggle{width:68px;transform:scale(.91);transform-origin:center}body.invitation-open{padding:72px 8px 26px}.cover-topline{font-size:11px}}
+.map-button:hover,.share-button:hover,.map-button:focus-visible,.share-button:focus-visible{background:#385844}
+.floating-directions{box-shadow:0 5px 18px #18362955,inset 0 0 0 3px #ffffff12}
+.floating-directions:hover,.floating-directions:focus-visible{background:#385844;box-shadow:0 8px 24px #18362966}
+.ayyappa-toggle{width:65px;height:22px}
+.ayyappa-toggle input[type="checkbox"]{width:65px;height:22px;padding-right:22px;border-radius:22px;background-position:0 0,13px 0}
+.ayyappa-toggle input[type="checkbox"]:after{width:43px;height:22px;border-radius:22px}
+.ayyappa-toggle input[type="checkbox"]:checked{padding-left:22px;background-position:0 0,30px 0}
+@media(max-width:520px){.ayyappa-toggle{width:60px;height:21px;transform:none}.ayyappa-toggle input[type="checkbox"]{width:60px;height:21px;padding-right:21px}.ayyappa-toggle input[type="checkbox"]:after{width:39px;height:21px}.ayyappa-toggle input[type="checkbox"]:checked{padding-left:21px;background-position:0 0,28px 0}}
+
+/* Landscape invitation composition for wide screens; portrait reading order remains on mobile. */
+.invitation-shell.is-open{width:min(100%,1180px);transition:width .35s ease}
+.invitation-shell.is-open .invitation{padding:44px clamp(34px,5vw,64px) 34px}
+.invitation-layout{display:grid;grid-template-columns:minmax(270px,.82fr) minmax(0,1.18fr);column-gap:clamp(30px,4vw,54px);align-items:center}
+.main-photo{grid-column:1;grid-row:1;align-self:center;margin:0 auto}
+.main-photo img{max-height:450px}
+.invitation-copy{grid-column:2;grid-row:1;display:flex;flex-direction:column;min-width:0}
+.invitation-copy .host{order:1}
+.invitation-copy .hero{order:2}
+.invitation-copy .date-card{order:3}
+.invitation-copy .message{order:4}
+.invitation-copy .auspicious{margin:0 0 18px;padding:11px 0;border-top:1px solid #cdb783;border-bottom:1px solid #cdb783;background:linear-gradient(90deg,transparent,#cdb7831c 14%,#cdb7831c 86%,transparent)}
+.invitation-copy .host{padding-bottom:15px}
+.invitation-copy .hero h1{font-weight:600;line-height:1.55}
+.cover-subtitle{font-weight:600}
+.closing{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(270px,.8fr);align-items:center;gap:clamp(24px,4vw,50px);margin:28px 0 0;padding-top:22px;border-top:1px solid #cdb783}
+.closing-photos{display:flex;align-items:center;justify-content:center;gap:16px;min-width:0}
+.closing-photos .framed-photo{margin:0}
+.family-photo img{max-height:205px}
+.host-photo img{max-height:205px}
+.host-signoff{text-align:center}
+.host-signoff .host-phone{margin:14px 0 2px;font-size:16px}
+.venue-heading{gap:12px}
+.footer{margin-top:10px}
+.invitation-copy .auspicious{position:relative;display:flex;flex-wrap:nowrap;justify-content:space-around;gap:clamp(8px,1.5vw,18px);color:var(--gold);font-weight:600;font-size:clamp(13px,1.55vw,17px)}
+.floral-separator{display:inline-flex;flex:0 0 26px;align-items:center;justify-content:center;color:var(--gold);font-size:0;font-style:normal}
+.floral-separator svg{display:block;width:25px;height:25px}
+.invitation-copy .auspicious:before,.invitation-copy .auspicious:after{position:absolute;top:50%;width:9px;height:17px;content:"";border:1px solid #85906a;border-radius:100% 0 100% 0;opacity:.8}
+.invitation-copy .auspicious:before{left:1px;transform:translateY(-50%) rotate(-38deg)}
+.invitation-copy .auspicious:after{right:1px;transform:translateY(-50%) rotate(142deg)}
+.hero h1{font-weight:600}
+.cover-subtitle{font-weight:600}
+@media(min-width:701px) and (max-width:980px){.invitation-shell.is-open{width:min(100%,960px)}.invitation-shell.is-open .invitation{padding:38px 34px 30px}.invitation-layout{grid-template-columns:minmax(235px,.72fr) minmax(0,1.28fr);column-gap:26px}.main-photo img{max-height:390px}.closing{grid-template-columns:minmax(0,1fr) minmax(230px,.85fr);gap:22px}.closing-photos{gap:10px}.family-photo img,.host-photo img{max-height:170px}}
+@media(max-width:700px){.invitation-shell.is-open{width:100%}.invitation-shell.is-open .invitation{padding:49px 24px 37px}.invitation-layout{display:flex;flex-direction:column;align-items:stretch;gap:0}.invitation-copy{display:flex;flex-direction:column}.invitation-copy .auspicious{order:0;flex-wrap:wrap;justify-content:center;gap:8px 10px;margin:0 0 16px;padding:10px 4px;font-size:clamp(12px,3.7vw,16px)}.invitation-copy .host{order:1}.invitation-copy .hero{order:2}.invitation-copy .message{order:3}.invitation-copy .date-card{order:4}.main-photo{order:5;margin:20px auto 23px}.closing{display:flex;flex-direction:column;align-items:center;gap:14px;margin:20px 0 0;padding-top:18px}.closing-photos{flex-direction:column;gap:12px;width:100%}.family-photo img{max-height:300px}.host-photo img{max-height:270px}.host-signoff{width:100%}.invitation-copy .auspicious:before,.invitation-copy .auspicious:after{display:none}.floral-separator{flex-basis:22px}.floral-separator svg{width:22px;height:22px}}
+@media(hover:hover){.cover:not(.is-opening):hover{transform:translateY(-3px);box-shadow:0 14px 28px #18362925}}
+.cover:active{transform:scale(.992);box-shadow:0 4px 12px #18362922}
+.cover:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+
+/* Editorial layout: the Mala photo and Guru Swamy portrait anchor the invitation story. */
+.invitation-shell.is-open{width:min(100%,1220px)}
+.invitation-shell.is-open .invitation{padding:42px clamp(34px,5vw,62px) 32px}
+.opening-auspicious{position:relative;display:flex;flex-wrap:nowrap;align-items:center;justify-content:center;gap:clamp(15px,2.2vw,30px);margin:0 auto 25px;padding:12px 24px;border-top:1px solid #cdb783;border-bottom:1px solid #cdb783;background:linear-gradient(90deg,transparent,#cdb78318 13%,#cdb78318 87%,transparent);color:var(--gold);font-size:clamp(14px,1.6vw,18px);font-weight:600}
+.opening-auspicious:before,.opening-auspicious:after{position:absolute;top:50%;width:9px;height:17px;content:"";border:1px solid #85906a;border-radius:100% 0 100% 0;opacity:.8}
+.opening-auspicious:before{left:3px;transform:translateY(-50%) rotate(-38deg)}
+.opening-auspicious:after{right:3px;transform:translateY(-50%) rotate(142deg)}
+.invitation-layout{grid-template-columns:minmax(300px,.82fr) minmax(0,1.18fr);column-gap:clamp(32px,4vw,58px);row-gap:0}
+.main-photo{align-self:center;margin:0 auto}
+.main-photo img{max-height:460px}
+.invitation-copy{gap:0}
+.guru-identity{display:flex;align-items:center;gap:17px;margin:0 0 13px;padding:0 0 15px;border-bottom:1px solid #cdb783}
+.guru-photo{flex:0 0 auto;margin:0;padding:5px}
+.guru-photo img{max-height:150px;max-width:115px}
+.guru-identity .host{text-align:left;padding:0}
+.guru-identity .host:after{display:none}
+.guru-identity .host-name{font-size:clamp(22px,2.4vw,29px);font-weight:600}
+.guru-identity .host-role,.guru-identity .host-study{font-size:clamp(15px,1.55vw,17px);line-height:1.7}
+.invitation-copy .hero h1{font-size:clamp(25px,3vw,36px);font-weight:600;line-height:1.48}
+.invitation-copy .title-flourish{margin:8px auto 12px}
+.invitation-copy .date-card{order:3;margin-top:6px}
+.invitation-copy .message{order:4;margin-top:17px}
+.invitation-copy .message p{font-size:clamp(17px,1.48vw,19px);line-height:1.95;margin-bottom:13px}
+.date-card{gap:clamp(13px,2vw,27px);padding:13px 10px}
+.date-piece strong{font-size:clamp(18px,2vw,24px)}
+.closing{grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr);gap:clamp(28px,4vw,54px);margin-top:25px;padding-top:20px}
+.closing-photos{justify-content:flex-start}
+.closing-photos .family-photo img{max-height:220px}
+.host-signoff{text-align:left}
+.host-signoff .venue-heading{justify-content:flex-start}
+.host-signoff .venue-heading span:first-child{width:24px;background:#b18b4d}
+.host-signoff .venue-heading span:last-child{display:none}
+.host-signoff .closing-message{margin:13px 0;color:#49392e;font-size:16px;line-height:1.85}
+.host-signoff .closing-host-name{margin:8px 0 0;color:var(--maroon);font-size:20px;font-weight:600}
+.host-signoff .host-phone{margin:5px 0 0;font-size:15px}
+.host-signoff .map-button,.host-signoff .share-button{margin-top:12px}
+.footer{margin-top:8px}
+@media(min-width:701px) and (max-width:980px){.invitation-shell.is-open{width:min(100%,960px)}.invitation-shell.is-open .invitation{padding:34px 30px 27px}.invitation-layout{grid-template-columns:minmax(245px,.76fr) minmax(0,1.24fr);column-gap:24px}.main-photo img{max-height:390px}.guru-identity{gap:12px}.guru-photo img{max-height:130px;max-width:100px}.guru-identity .host-role,.guru-identity .host-study{font-size:14px}.invitation-copy .message p{font-size:16px;line-height:1.8}.closing{grid-template-columns:minmax(0,1fr) minmax(270px,.95fr);gap:22px}.closing-photos .family-photo img{max-height:190px}}
+@media(max-width:700px){.invitation-shell.is-open{width:100%}.invitation-shell.is-open .invitation{padding:44px 22px 30px}.opening-auspicious{flex-wrap:wrap;gap:8px 10px;margin-bottom:20px;padding:10px 12px;font-size:clamp(12px,3.7vw,16px)}.opening-auspicious:before,.opening-auspicious:after{display:none}.invitation-layout{display:flex;flex-direction:column;align-items:stretch}.invitation-copy{display:flex;flex-direction:column}.guru-identity{order:1;gap:13px;margin-bottom:15px;padding-bottom:14px}.guru-photo img{max-height:132px;max-width:102px}.guru-identity .host-name{font-size:clamp(20px,5vw,25px)}.guru-identity .host-role,.guru-identity .host-study{font-size:clamp(14px,3.5vw,16px)}.invitation-copy .hero{order:2}.invitation-copy .hero h1{font-size:clamp(23px,6vw,30px);line-height:1.62}.invitation-copy .date-card{order:3;margin-top:2px}.invitation-copy .message{order:4;margin-top:20px}.invitation-copy .message p{font-size:17px;line-height:2.03}.main-photo{order:5;margin:19px auto 23px}.main-photo img{max-height:430px}.closing{display:flex;flex-direction:column;align-items:stretch;gap:16px;margin-top:18px;padding-top:17px}.closing-photos{justify-content:center}.closing-photos .family-photo img{max-height:290px}.host-signoff{text-align:center}.host-signoff .venue-heading{justify-content:center}.host-signoff .venue-heading span:first-child{width:42px;background:linear-gradient(90deg,transparent,#b18b4d)}.host-signoff .venue-heading span:last-child{display:block}.host-signoff .closing-message{font-size:16px;line-height:1.9}.host-signoff .map-button,.host-signoff .share-button{margin-left:3px;margin-right:3px}}
