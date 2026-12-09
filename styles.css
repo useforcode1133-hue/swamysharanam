@@ -177,6 +177,8 @@ html:lang(en) .cover-topline{font-family:Georgia,serif;font-size:clamp(11px,2.2v
 .closing-host-row{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:7px 0;border-bottom:1px solid #cdb783;text-align:center}
 .closing-host-row h2{margin:0;color:var(--maroon);font-size:clamp(16px,1.8vw,19px);font-weight:600}
 .host-signoff .closing-host-name{margin:0;text-align:center;font-size:clamp(17px,2vw,20px)}
+.closing-invite{text-align:center}
+.closing-invite .closing-message{margin:13px 0;color:#49392e;font-size:16px;line-height:1.85}
 .closing-guru{margin:12px 0 4px;padding-bottom:10px}
 .venue-map{width:100%;margin:14px 0 18px;overflow:hidden;border:1px solid #b18b4d;border-radius:12px;background:#f8f1e4;box-shadow:0 5px 16px #56391b18}
 .venue-map-frame{position:relative}
@@ -199,3 +201,14 @@ html:lang(en) .cover-topline{font-family:Georgia,serif;font-size:clamp(11px,2.2v
 /* Crop the new family portrait to its seated subjects without changing the source photo. */
 .family-photo{display:block;width:min(100%,480px);aspect-ratio:4/3}
 .family-photo img{width:100%;height:100%;max-height:none;object-fit:cover;object-position:50% 58%}
+@media(min-width:701px){
+  .closing{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"family invite" "guru map";align-items:start;gap:clamp(24px,3.5vw,44px)}
+  .closing-invite{grid-area:invite}
+  .closing-photos{grid-area:family;align-items:flex-start;justify-content:center}
+  .closing-guru-panel{grid-area:guru;min-width:0}
+  .closing-map-panel{grid-area:map;min-width:0}
+  .closing-guru{margin:0 0 12px}
+  .closing-map-panel .venue-map{margin-top:0}
+  .family-photo{display:table;width:fit-content;max-width:100%;aspect-ratio:auto;padding:0}
+  .family-photo img{width:320px;max-width:100%;height:auto;max-height:none;object-fit:contain;object-position:center}
+}
