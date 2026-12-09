@@ -175,8 +175,8 @@ html:lang(en) .cover-topline{font-family:Georgia,serif;font-size:clamp(11px,2.2v
 }
 
 .closing-host-row{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:7px 0;border-bottom:1px solid #cdb783;text-align:center}
-.closing-host-row h2{margin:0;color:var(--maroon);font-size:clamp(16px,1.8vw,19px);font-weight:600}
-.host-signoff .closing-host-name{margin:0;text-align:center;font-size:clamp(17px,2vw,20px)}
+.closing-host-row h2{margin:0;color:var(--maroon);font-size:clamp(16px,1.8vw,19px);font-weight:700}
+.closing-host-name{margin:0;color:var(--maroon);text-align:center;font-size:clamp(17px,2vw,20px);font-weight:600}
 .closing-invite{text-align:center}
 .closing-invite .closing-message{margin:13px 0;color:#49392e;font-size:16px;line-height:1.85}
 .closing-guru{margin:12px 0 4px;padding-bottom:10px}
